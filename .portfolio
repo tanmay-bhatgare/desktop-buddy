@@ -1,0 +1,10 @@
+{
+  "name": "Desktop Buddy",
+  "description": "Your own desktop buddy to get rid of your loneliness while doing absolutely nothing",
+  "tech": [
+    "Python",
+    "PySide6"
+  ],
+  "github": "https://www.github.com/tanmay-bhatgare/desktop-buddy",
+  "featured": true
+}
